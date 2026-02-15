@@ -10,8 +10,16 @@ namespace oopsExample_MultipleInheritence
     {
         static void Main(string[] args)
         {
-            c C1 = new c();
+           /* c C1 = new c();
             C1.add();
+           */
+           // ==============================
+           Child child = new Child();
+            IFather Father = new Child();
+            Father.Show();
+            IMother Mother = new Child();
+            Mother.Show();  
+            Console.ReadLine();
         }
     }
 }

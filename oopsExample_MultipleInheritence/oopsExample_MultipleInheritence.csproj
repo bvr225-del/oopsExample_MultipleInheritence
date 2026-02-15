@@ -46,6 +46,9 @@
     <Compile Include="a.cs" />
     <Compile Include="b.cs" />
     <Compile Include="c.cs" />
+    <Compile Include="Child.cs" />
+    <Compile Include="IFather.cs" />
+    <Compile Include="IMother.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>

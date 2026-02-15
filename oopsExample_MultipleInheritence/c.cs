@@ -8,9 +8,10 @@ namespace oopsExample_MultipleInheritence
 {
     //Error:Class 'c' cannot have multiple base classes: 'a' and 'b'
     //By using Interface we can implement this multiple inheritence concept.
-    internal class c:a, b //Through classes not supported multiple inheitence.
+   /* internal class c : a, b //Through classes not supported multiple inheitence.
     {
     }
+    */
 }
 /*
  1.can we inherit 2 base class to child class?
